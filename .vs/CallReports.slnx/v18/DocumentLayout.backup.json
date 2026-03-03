@@ -1,0 +1,360 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\services\\fakecallextractionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\services\\fakecallextractionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\services\\kalliopeclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\services\\kalliopeclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\controllers\\extractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\controllers\\extractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\services\\icallextractionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\services\\icallextractionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\models\\extractpreviewresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\models\\extractpreviewresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\models\\callrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\models\\callrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\models\\extractpreviewrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\models\\extractpreviewrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\models\\extractfilters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\models\\extractfilters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\services\\ikalliopeclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\services\\ikalliopeclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\infrastructure\\inmemorysessionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\infrastructure\\inmemorysessionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\infrastructure\\isessionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\infrastructure\\isessionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\models\\sessioninfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\models\\sessioninfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\models\\logoutrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\models\\logoutrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|c:\\users\\dragonifrancesco\\desktop\\stage\\callreports\\callreports.api\\callreports.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6805CF51-E65A-453F-8878-C675D93331A2}|CallReports.Api\\CallReports.Api.csproj|solutionrelative:callreports.api\\callreports.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CallRecord.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\CallRecord.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Models\\CallRecord.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\CallRecord.cs",
+              "RelativeToolTip": "CallReports.Api\\Models\\CallRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:58:44.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExtractPreviewRequest.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\ExtractPreviewRequest.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Models\\ExtractPreviewRequest.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\ExtractPreviewRequest.cs",
+              "RelativeToolTip": "CallReports.Api\\Models\\ExtractPreviewRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:58:19.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExtractFilters.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\ExtractFilters.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Models\\ExtractFilters.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\ExtractFilters.cs",
+              "RelativeToolTip": "CallReports.Api\\Models\\ExtractFilters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:57:51.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KalliopeClient.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Services\\KalliopeClient.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Services\\KalliopeClient.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Services\\KalliopeClient.cs",
+              "RelativeToolTip": "CallReports.Api\\Services\\KalliopeClient.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:51:09.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICallExtractionService.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Services\\ICallExtractionService.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Services\\ICallExtractionService.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Services\\ICallExtractionService.cs",
+              "RelativeToolTip": "CallReports.Api\\Services\\ICallExtractionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T10:30:05.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Program.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Program.cs",
+              "RelativeToolTip": "CallReports.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:33:30.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExtractPreviewResponse.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\ExtractPreviewResponse.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Models\\ExtractPreviewResponse.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\ExtractPreviewResponse.cs",
+              "RelativeToolTip": "CallReports.Api\\Models\\ExtractPreviewResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:59:13.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FakeCallExtractionService.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Services\\FakeCallExtractionService.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Services\\FakeCallExtractionService.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Services\\FakeCallExtractionService.cs",
+              "RelativeToolTip": "CallReports.Api\\Services\\FakeCallExtractionService.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAQwFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T10:30:43.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExtractController.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Controllers\\ExtractController.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Controllers\\ExtractController.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Controllers\\ExtractController.cs",
+              "RelativeToolTip": "CallReports.Api\\Controllers\\ExtractController.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAQwLsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:59:41.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IKalliopeClient.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Services\\IKalliopeClient.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Services\\IKalliopeClient.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Services\\IKalliopeClient.cs",
+              "RelativeToolTip": "CallReports.Api\\Services\\IKalliopeClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:50:50.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CallReports.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CallReports.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T09:31:06.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CallReports.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:53:05.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InMemorySessionStore.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Infrastructure\\InMemorySessionStore.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Infrastructure\\InMemorySessionStore.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Infrastructure\\InMemorySessionStore.cs",
+              "RelativeToolTip": "CallReports.Api\\Infrastructure\\InMemorySessionStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:50:20.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ISessionStore.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Infrastructure\\ISessionStore.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Infrastructure\\ISessionStore.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Infrastructure\\ISessionStore.cs",
+              "RelativeToolTip": "CallReports.Api\\Infrastructure\\ISessionStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:50:00.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SessionInfo.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\SessionInfo.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Models\\SessionInfo.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\SessionInfo.cs",
+              "RelativeToolTip": "CallReports.Api\\Models\\SessionInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:49:37.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LogoutRequest.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\LogoutRequest.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Models\\LogoutRequest.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\LogoutRequest.cs",
+              "RelativeToolTip": "CallReports.Api\\Models\\LogoutRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:49:14.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Models\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\LoginResponse.cs",
+              "RelativeToolTip": "CallReports.Api\\Models\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:48:54.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Models\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "CallReports.Api\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:48:31.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HealthController.cs",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Controllers\\HealthController.cs",
+              "RelativeDocumentMoniker": "CallReports.Api\\Controllers\\HealthController.cs",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\Controllers\\HealthController.cs",
+              "RelativeToolTip": "CallReports.Api\\Controllers\\HealthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:46:38.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CallReports.Api",
+              "DocumentMoniker": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\CallReports.Api.csproj",
+              "RelativeDocumentMoniker": "CallReports.Api\\CallReports.Api.csproj",
+              "ToolTip": "C:\\Users\\dragonifrancesco\\Desktop\\STAGE\\CallReports\\CallReports.Api\\CallReports.Api.csproj",
+              "RelativeToolTip": "CallReports.Api\\CallReports.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-02T09:45:25.549Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
